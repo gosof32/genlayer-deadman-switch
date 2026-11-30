@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture (hand-built): an Atom feed whose <updated> values do not parse.
+     The contract must answer UNREADABLE / bad_activity_date. -->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>tag:example.com,2008:/broken-user</id>
+  <link type="text/html" rel="alternate" href="https://example.com/broken-user"/>
+  <link type="application/atom+xml" rel="self" href="https://example.com/broken-user.atom"/>
+  <title>Broken User Feed</title>
+  <updated>not-a-date</updated>
+  <entry>
+    <id>tag:example.com,2008:push/1</id>
+    <published>sometime yesterday</published>
+    <updated>not-a-date</updated>
+    <link type="text/html" rel="alternate" href="https://example.com/broken-user/repo"/>
+    <title type="html">broken-user pushed to main</title>
+    <author><name>broken-user</name></author>
+  </entry>
+</feed>

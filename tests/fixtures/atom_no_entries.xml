@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture (hand-built): an Atom feed with no <updated> element at all.
+     The contract must answer UNREADABLE / no_activity_date. -->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>tag:example.com,2008:/empty-user</id>
+  <link type="text/html" rel="alternate" href="https://example.com/empty-user"/>
+  <link type="application/atom+xml" rel="self" href="https://example.com/empty-user.atom"/>
+  <title>Empty User Feed</title>
+</feed>

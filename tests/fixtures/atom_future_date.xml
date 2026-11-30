@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture (hand-built): an Atom feed whose newest entry is dated in the future.
+     The contract must answer UNREADABLE / future_date, never ACTIVE on a future timestamp. -->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>tag:example.com,2008:/future-user</id>
+  <link type="text/html" rel="alternate" href="https://example.com/future-user"/>
+  <link type="application/atom+xml" rel="self" href="https://example.com/future-user.atom"/>
+  <title>Future User Feed</title>
+  <updated>2027-06-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:example.com,2008:push/1</id>
+    <published>2027-06-01 00:00:00 UTC</published>
+    <updated>2027-06-01 00:00:00 UTC</updated>
+    <link type="text/html" rel="alternate" href="https://example.com/future-user/repo"/>
+    <title type="html">future-user pushed to main</title>
+    <author><name>future-user</name></author>
+  </entry>
+</feed>

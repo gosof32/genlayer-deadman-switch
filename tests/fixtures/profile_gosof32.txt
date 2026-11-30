@@ -1,0 +1,13 @@
+gosof32 (Muhammad Rivaldo) - GitHub profile, rendered as plain text.
+Synthetic fixture (hand-built, in the shape of what gl.nondet.web.render(url, mode="text")
+returns for https://github.com/gosof32): a short profile page with one dated activity line.
+
+gosof32
+Muhammad Rivaldo
+Riau, Indonesia
+Joined GitHub on 12 October 2024
+210 followers - 15 following
+
+Recent activity
+gosof32 pushed 3 commits to main in gosof32/terms-watch-dapp on 29 November 2026.
+Popular repositories: terms-watch-dapp, domain-proof-dapp, parametric-shield-dapp.
