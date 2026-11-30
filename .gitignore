@@ -1,0 +1,7 @@
+node_modules/
+dist/
+artifacts/
+.env
+*.key
+__pycache__/
+.pytest_cache/
